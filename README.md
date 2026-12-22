@@ -1,6 +1,5 @@
 - 👋 Hi, I’m Aditi!
-- 🌱 I’m currently studying Data Science at UC Berkeley.
-- 👀 I’m interested in big data visualization/analytics, AI/ML/NLP, and software engineering/product development!
+- 🌱 I graduated with a B.A. in Data Science from UC Berkeley.
 - 📫 Email me at aditichatterjee@berkeley.edu
 
 <!---
